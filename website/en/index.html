@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tang! Your phone’s texts and calls on your Mac</title>
+    <meta name="description" content="Reply to your Android phone’s texts and answer or end its calls from your Mac. Sent only to your own Mac on the same Wi-Fi.">
+    <meta property="og:title" content="Tang! Your phone’s texts and calls on your Mac">
+    <meta property="og:description" content="Reply to your Android phone’s texts and answer or end its calls from your Mac. Sent only to your own Mac on the same Wi-Fi.">
+    <meta property="og:image" content="https://yangtaengg.github.io/Tang/img/icon.png">
+    <link rel="alternate" hreflang="ko" href="https://yangtaengg.github.io/Tang/">
+    <link rel="alternate" hreflang="en" href="https://yangtaengg.github.io/Tang/en/">
+    <link rel="icon" href="../img/icon.png">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="band top">
+      <div class="in">
+        <nav class="nav">
+          <a class="brand" href="./"><img src="../img/icon.png" width="36" height="36" alt="">Tang!</a>
+          <a class="lang" id="lang" href="../" lang="ko">한국어</a>
+        </nav>
+        <div class="hero">
+          <div>
+            <h1>Your phone’s texts and calls, on your Mac</h1>
+            <p class="lead">Reply to a text the moment it arrives. Answer or end a call with one click.</p>
+            <div class="get">
+              <a class="btn" href="https://github.com/yangtaengg/Tang/releases/latest/download/Tang-macOS.zip">Get the Mac app</a>
+              <span class="soon">Android app coming soon</span>
+            </div>
+            <p class="req">Free · macOS 13 or later · Android 12 or later</p>
+          </div>
+          <div class="shot">
+            <div class="win"><div class="bar"><i></i><i></i><i></i></div><img src="../img/reply-en.png" width="800" height="920" alt="Replying to a text in the Mac app"></div>
+            <div class="phone"><img src="../img/phone-en.png" width="1080" height="2400" alt="The phone app connected to a Mac"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band">
+        <div class="in">
+          <div class="row">
+            <div><h2>Answer or end calls from your Mac</h2><p>Can’t talk? Reply with a text instead. You talk on your phone.</p></div>
+            <div class="pics"><img src="../img/call-en.png" width="680" height="314" alt="The window that appears on the Mac for an incoming call"><img src="../img/call-reply-en.png" width="680" height="626" alt="Replying to a call with a text"></div>
+          </div>
+          <div class="row">
+            <div><h2>Copy codes in one click</h2><p>When a verification code arrives, copy it right from the new message window.</p></div>
+            <div class="pics one"><img src="../img/code-en.png" width="720" height="344" alt="A message window with a Copy code button"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band start">
+        <div class="in">
+          <h2>Get started</h2>
+          <ol class="steps">
+            <li><h3>Install Tang! on your Mac</h3><p>Open the download and move Tang! to Applications. If macOS blocks it, go to System Settings &gt; Privacy &amp; Security and choose Open Anyway.</p></li>
+            <li><h3>Install Tang! on your phone</h3><p>It will be available on Google Play soon.</p></li>
+            <li><h3>Allow access on the phone</h3><p>Turn on notification access. Allow SMS too if you want to reply from your Mac.</p></li>
+            <li><h3>Scan the QR code</h3><p>Click the speech bubble in the Mac menu bar, choose Pair device, and scan it with your phone. Both devices must be on the same Wi-Fi.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band safe">
+        <div class="in row">
+          <div><h2>Only to your Mac, on your Wi-Fi</h2><p>No account needed.</p></div>
+          <ul>
+            <li><h3>Encrypted</h3><p>Only the Mac you paired by QR code can read what is sent.</p></li>
+            <li><h3>Never sent to the developer</h3><p>Your texts and call alerts do not pass through a developer server.</p></li>
+            <li><h3>Stop any time</h3><p>Disconnect on the phone and it stops right away.</p></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band foot">
+      <div class="in">
+        <span>Tang!</span>
+        <a href="https://github.com/yangtaengg/Tang/blob/main/PRIVACY_POLICY.md">Privacy policy</a>
+        <a href="https://github.com/yangtaengg/Tang/issues">Contact</a>
+        <a href="https://github.com/yangtaengg/Tang/releases">All versions</a>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("lang").addEventListener("click", function () {
+        try { localStorage.setItem("tang-lang", "ko"); } catch (e) {}
+      });
+    </script>
+  </body>
+</html>
